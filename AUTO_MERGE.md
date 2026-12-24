@@ -5,7 +5,7 @@ PR could merge without a maintainer. It runs in shadow mode: it reports a verdic
 A maintainer merges every PR.
 
 Every merge to main, documentation included, builds the web image and deploys it to production. The
-release workflow also runs: a `feat`, `fix` or `perf` commit publishes a new plugin version and CLI
+release workflow also runs: a `feat`, `fix`, `perf` or `revert` commit publishes a new plugin version and CLI
 binaries. Nobody approves the deploy after a merge, so these rules allow documentation only.
 
 ## What a passing verdict requires
